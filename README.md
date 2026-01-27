@@ -29,4 +29,11 @@ pip install numpy matplotlib
 python tesseract.py
 ```
 
+## Example
+
+
+https://github.com/user-attachments/assets/c60c99ea-4cec-48f2-8788-f1085db37d3b
+
+
+
 ## Have Fun
